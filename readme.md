@@ -1,1 +1,1 @@
-## Hello, Git!
+## Hello, world! I'm practicing using git.
